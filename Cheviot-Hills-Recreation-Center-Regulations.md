@@ -1,20 +1,30 @@
-CHEVIOT HILLS RECREATION CENTER PROHIBITS:
+Cheviot Hills Recreation Center PROHIBITS a variety of things.  We have broken them down into categories to make it easier to read.
+
+### Food and Beverage
 - ALCOHOLIC BEVERAGES IN ANY FORM
-- GAMBLING
-- LITTERING
+- PERSONAL BARBECUES
+- FOOD OR GAME TRUCKS
+
+### Noise
 - PLAYING AMPLIFIED SOUND
-- POSTING OF SIGNS
-- UNLEASHED DOGS
-- SMOKING
-- ANIMAL RIDES
-- CANOPIES
 - DISK JOCKIES
+
+### Animals
+- UNLEASHED DOGS
+- ANIMAL RIDES
+- PETTING ZOOS
+
+### Infrastructure
+- CANOPIES
+- POSTING OF SIGNS
 - DUNK TANKS
 - GENERATORS
 - MOON BOUNCES
-- PETTING ZOOS
-- PERSONAL BARBECUES
-- FOOD OR GAME TRUCKS
+
+### Behavior 
+- SMOKING
+- GAMBLING
+- LITTERING
 
 PARKING: There is absolutely NO parking in red/yellow zones, no double parking at any time,
 no parking in designated staff spaces, and no parking in the tennis court parking lot. Violators
