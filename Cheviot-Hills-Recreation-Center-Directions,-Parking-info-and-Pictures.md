@@ -1,6 +1,6 @@
 Cheviot Hills Recreation Center Directions
 
-<img src="https://github.com/hackforla/admin/assets/37763229/18551d56-5cc7-4dda-acf4-59017fe89f80" width=600px>
+<a href"<img src="https://www.google.com/maps/@34.0455848,-118.4123468,3a,75y,115.8h,90t/data=!3m7!1e1!3m5!1sSbq6gzt7wuK5f3EgPg-nZA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DSbq6gzt7wuK5f3EgPg-nZA%26cb_client%3Dmaps_sv.share%26w%3D900%26h%3D600%26yaw%3D115.80002874610106%26pitch%3D0%26thumbfov%3D90!7i16384!8i8192?coh=205410&entry=ttu"><https://github.com/hackforla/admin/assets/37763229/18551d56-5cc7-4dda-acf4-59017fe89f80" width=600px></a>
 
 [360 view of the picnic area and park](https://www.google.com/maps/@34.0455848,-118.4123468,3a,75y,115.8h,90t/data=!3m7!1e1!3m5!1sSbq6gzt7wuK5f3EgPg-nZA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DSbq6gzt7wuK5f3EgPg-nZA%26cb_client%3Dmaps_sv.share%26w%3D900%26h%3D600%26yaw%3D115.80002874610106%26pitch%3D0%26thumbfov%3D90!7i16384!8i8192?coh=205410&entry=ttu)
 
