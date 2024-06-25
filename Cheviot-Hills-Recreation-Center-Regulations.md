@@ -33,6 +33,7 @@ responsibility of the person initiating the reservation to inform all members of
 these rules and regulations. 
 
 ---
+[Cheviot Hills Recreation Center Directions, Parking info and Pictures](https://github.com/civictechstructure/party/wiki/Cheviot-Hills-Recreation-Center-Directions,-Parking-info-and-Pictures)
 This information was sourced from [Cheviot Hills Recreation Center Facility Rental Information and Policies](https://www.laparks.org/sites/default/files/reccenter/cheviot-hills-recreation-center/pdf/2021-facility-rental-information-and-policies.pdf)
 
 This information is provided by CTS for the Hack for LA 2024 Summer Potluck Picnic
