@@ -20,4 +20,5 @@ The party is located in Picnic Area 2 of The Cheviot Hills Recreation Area
 - Contributions
   - please check out what other [people are bringing](https://docs.google.com/spreadsheets/d/1uwrrc3SCPRKSxB3qJMysBtJTK0tJWgzk0BehrZP9IrY/preview) and then fill out the [contribution form](https://docs.google.com/forms/d/1maxqwbZQLesyZ6y2eypdriadWMTNYnYCb-XtfAdDlr0/viewform) with the items you plan to bring
   - If you can't bring anything (time or ability constraints) we have an option for that on the contribution form
-  - If you can't bring anything (monetarily), please still fill out the contribution form. There is an option for not brining anything, and this will let us know who has not filled out the form, so we can bug them.  We will of course keep this information completely confidential, and it will not be published or shared.
+  - If you can't bring anything (monetarily), please still fill out the contribution form. There is an option for not bringing anything, and this will let us know who has not filled out the form, so we can bug them.  We will of course keep this information completely confidential, and it will not be published or shared.
+  - Don't forget to bring any games or activities that don't violate the [Cheviot Hills Recreation Center Regulations](https://github.com/civictechstructure/party/wiki/Cheviot-Hills-Recreation-Center-Regulations)
