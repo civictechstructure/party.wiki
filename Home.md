@@ -2,3 +2,10 @@
 
 
 Here you will find information about upcoming or past events
+
+At the beginning of the Covid  Pandemic we moved Hack for LA to a fully online community.  Every year we try to have some in person get-togethers in various locations.  Here are some of our past events
+- [2024 Potluck Picnic](https://www.meetup.com/hackforla/events/301856645/)
+
+
+Here are the upcoming events
+- [2025 Potluck Picnic](https://www.meetup.com/hackforla/events/302274209/)
