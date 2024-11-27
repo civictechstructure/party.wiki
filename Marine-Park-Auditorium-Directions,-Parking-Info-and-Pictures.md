@@ -19,9 +19,9 @@ There is designated handicap parking in front of the auditorium, and the entranc
 ### Cost
 - Parking
   - The parking at the park is FREE
-  - If the parking lots fill up, remember to observe any neighborhood parking restrictions
+  - If the parking lot fills up, remember to observe any neighborhood parking restrictions (neighborhood parking is by resident permit only)
 - Contributions
-  - Food, Drink and BBQ
+  - Food and Non-Alcoholic Drinks
     - please check out what other [people are bringing](https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview) and then fill out the [contribution form](https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform) with the items you plan to bring
   - Donations instead of food/drink contributions
      - If you can't bring anything (time or ability constraints) we have an option for that on the contribution form
