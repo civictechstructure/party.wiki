@@ -2,3 +2,28 @@ Marine Park Auditorium Directions
 
 Needs image source
 <br>[360 view of the park and building](https://www.google.com/maps/place/Marine+Park/@34.0060076,-118.4653819,3a,75y,197.32h,90t/data=!3m7!1e1!3m5!1sa53BRROxfRBi-w8hx8I3ng!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Da53BRROxfRBi-w8hx8I3ng%26yaw%3D197.31873!7i16384!8i8192!4m6!3m5!1s0x80c2baddb1503df3:0xcaffdbaae31642fe!8m2!3d34.0056071!4d-118.4655406!16s%2Fg%2F1tcx_2kg?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D)
+
+### Location
+This party is being hosted in the Marine Park Auditorium at the Marine Park
+Address: 1406 Marine St, Santa Monica, CA 90405
+
+### Accessibility
+There is designated handicap parking in front of the auditorium, and the entrance is wheel chair accessible.
+
+### Directions
+
+- Google Map directions
+
+### Cost
+- Parking
+  - The parking at the park is FREE
+  - If the parking lots fill up, remember to observe any neighborhood parking restrictions
+- Contributions
+  - Food, Drink and BBQ
+    - please check out what other [people are bringing](https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview) and then fill out the [contribution form](https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform) with the items you plan to bring
+  - Donations instead of food/drink contributions
+     - If you can't bring anything (time or ability constraints) we have an option for that on the contribution form
+  - Your presence is more important than what you bring
+    - If you can't bring anything (monetarily), please still fill out the contribution form. There is an option for not bringing anything, and this will let us know who has and has not filled out the form, so we can bug the people who have not.  We will of course keep this information completely confidential, and it will not be published or shared.  It will help us make sure that we buy enough extra food.
+  - Games and Activities
+    - Don't forget to bring any games or activities that don't violate the [Marine Park Regulations]()
