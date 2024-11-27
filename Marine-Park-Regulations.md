@@ -5,6 +5,7 @@ Marine Park PROHIBITS a variety of things.  We have broken them down into catego
 - NON-RECYCABLE PLASTIC AND STYROFOAM CONTAINERS
 
 ### Noise
+- NO AMPLIFIED SOUND 
 
 ### Animals
 - ALL, EXCEPT SERVICE ANIMALS
@@ -16,11 +17,11 @@ Marine Park PROHIBITS a variety of things.  We have broken them down into catego
 - SMOKING
 - VENDING
 
-PARKING: 
+### Parking 
+There are less than 50 parking spots, so we encourage people to carpool or take public transportation
 
----
 [Marine Park Directions, Parking info and Pictures](https://github.com/civictechstructure/party/wiki/Marine-Park-Auditorium-Directions,-Parking-Info-and-Pictures)
 
-This information was sourced from [PARK FACILITY RENTAL APPLICATION](https://anprod.active.com/santamonicarecreation/servlet/downloadFile.sdi?uploadedfile_id=Vk54VG1qMDRxaFVoY21KMVRKSFJhdz09)
+This information was sourced from [Santa Monica Gov Park Rules](https://www.santamonica.gov/park-rules)
 
 This information is provided by CTS for the Hack for LA 2024 Winter Social
