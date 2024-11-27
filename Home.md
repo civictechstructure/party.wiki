@@ -11,4 +11,5 @@ At the beginning of the Covid  Pandemic we moved Hack for LA to a fully online c
 
 
 Here are the upcoming events
+- [2024 Winter Social](https://www.meetup.com/hackforla/events/297884803/)
 - [2025 Potluck Picnic](https://www.meetup.com/hackforla/events/302274209/)
