@@ -14,7 +14,7 @@ There is designated handicap parking in front of the auditorium, and the entranc
 
 ### Directions
 
-- Google Map directions
+- [Google Maps directions](https://www.google.com/maps/place/1406+Marine+St,+Santa+Monica,+CA+90405/@34.0062222,-118.4676402,935m/data=!3m2!1e3!4b1!4m6!3m5!1s0x80c2baddc70a93c3:0x8e73843883137375!8m2!3d34.0062178!4d-118.4650653!16s%2Fg%2F11b8v5dh7g?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D)
 
 ### Cost
 - Parking
