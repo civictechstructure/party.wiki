@@ -2,7 +2,7 @@ Marine Park PROHIBITS a variety of things.  We have broken them down into catego
 
 ### Food and Beverage
 - ALCOHOLIC BEVERAGES IN ANY FORM
-- NON-RECYCABLE PLASTIC AND STYROFOAM CONTAINERS
+- non-recyclable plastic food and polystyrene (“Styrofoam”) containers. This includes no.6 in the recycling logo. For more information visit https://www.santamonica.gov/press/2018/08/15/santa-monica-city-council-approves-expanded-ban-on-single-use-plastics
 
 ### Noise
 - NO AMPLIFIED SOUND 
