@@ -117,6 +117,8 @@ function.
 hours.
 
 ---
+Excerpt from https://www.santamonica.gov/park-rules
+
 Rules and municipal codes have been established to promote safety, minimize conflicts between users, to preserve and protect Santa Monica's parks. Information is also available in the City's [Municipal Code](http://www.qcode.us/codes/santamonica/).
 
 Parks, Park Facilities, and the Beach
