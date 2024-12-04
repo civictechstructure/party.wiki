@@ -10,7 +10,7 @@ This party is being hosted in the Marine Park Auditorium at the Marine Park
 Address: 1406 Marine St, Santa Monica, CA 90405
 
 ### Accessibility
-There is designated handicap parking in front of the auditorium, and the entrance is wheel chair accessible.
+There is designated handicap parking in front of the auditorium.
 
 ### Directions
 
