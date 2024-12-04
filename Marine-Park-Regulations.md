@@ -115,3 +115,57 @@ function.
 14. Vending in parks is prohibited except as stated in section 6.36.030 of the Santa Monica Municipal Code.
 15. Santa Monica Lawn Bowls Club has access to the Douglas Park Clubhouse restroom during operating
 hours.
+
+---
+Rules and municipal codes have been established to promote safety, minimize conflicts between users, to preserve and protect Santa Monica's parks. Information is also available in the City's [Municipal Code](http://www.qcode.us/codes/santamonica/).
+
+Parks, Park Facilities, and the Beach
+
+Chapter One
+
+Pursuant to Section 4.55.400 of the Santa Monica Municipal Code (SMMC), the Director of Community and Cultural Services (the Department) hereby promulgates the following rules in order to maintain the City’s parks and the beach, preserve and protect their facilities and foliage, promote the safety and welfare of users, and minimize conflicts between uses.
+
+Pursuant to Section 4.55.420 (c) of the SMMC, any person violating any rule may be subject to administrative citations pursuant to Chapter 1.09 of the SMMC.
+
+Persons or groups authorized to produce or host an event in a park or at the beach may be exempt from some of the following rules, as specified in the City-issued events permit.
+
+
+1. General Park Rules
+   1. Park users must abide by the decision of the City’s Public Service Officers or other authorized City personnel regarding the interpretation of these rules.
+   2. No person shall use or play upon a park area, court or field when said area is posted as closed.
+   3. Park users shall not occupy park space that has been reserved by others holding City-issued use permits.
+   4. No person shall place or use umbrellas, canopies, or pop-up tents with open sides, if over 400 square feet in area, within any park.
+   5. No person shall place or use large inflatable structures (i.e., moon bouncer, bouncers, bounce houses, or inflatable obstacles used in interactive games) within any park.
+   6. No person shall place or use dunk tanks or carnival rides within any park.
+   7. Persons playing upon turf areas, except playing fields, must wear smooth-soled footwear. Footwear with cleats, spikes, or other specialty traction-enhancing surfaces whether metal, nylon, rubber, or plastic shall not be considered smooth-soled.
+   8. Persons occupying chess tables, but not playing chess, must yield to chess players.
+   9. No person shall place or use generators within any park unless authorized by the Fire Marshall.
+   10. No person shall add markings, lines, or symbols to any existing court unless approved in advance by the Department.
+   11. No person shall post signs or handbills on fences, buildings, or park amenities unless authorized by the Department.
+   12. No person shall store athletic, sports, or other equipment within any park unless otherwise lawfully authorized to do so.
+   13. Park users shall not produce loud and unreasonable noise, including, playing music, using amplification equipment, or playing a musical instrument, which disturbs, injures, or endangers the health or peace of others between the following hours:
+      14. 10 p.m. Sunday – 8 a.m. Monday 
+      15. 10 p.m. Monday – 8 a.m. Tuesday 
+      16. 10 p.m. Tuesday – 8 a.m. Wednesday 
+      17. 10 p.m. Wednesday – 8 a.m. Thursday 
+      18. 10 p.m. Thursday – 8 a.m. Friday 
+      19. 10 p.m. Friday – 8 a.m. Saturday 10 p.m. Saturday – 9 a.m. Sunday 
+20. All permit holders must display a copy of their permit when asked by authorized City personnel.
+21. Except as may be provided in an approved Community Events Permit, no person shall use or operate sound amplifying equipment within Ocean View Park. 
+22. Park equipment and installations, including but not limited to light poles, drinking fountains, public art, bleachers, pergolas, picnic tables, benches, railings, fencing, signs, bike racks, and barbeque grills, shall not be used for exercise activity, except for equipment specifically designated by signage for exercising.
+23. No person shall bathe, enter, wade in, be present in, or remain in any fountain in any City park. No person shall allow any animal in his or her custody or control to bathe, enter, wade in, be present in, or remain in any fountain in any City park. This rule shall not apply to the runnels in Tongva Park or to playground splash pads.
+24. No person shall operate or ride a pedicab within any park.
+
+XI. Park Meeting Rooms and Auditorium
+
+a) At least one supervising adult must be on-site for every group of ten children under the age of twelve.
+b) No person shall attach decorations using tape, nails, screws, staples, or other methods to walls, windows or other facility structures that might cause damage to the facility.
+c) No person shall light a candle, incense, oil burner, or another lighted device, except for temporary use on a cake.
+d) No person shall remove chairs, tables, or other equipment from the park facility.
+e) No person shall store equipment and/or supplies in a park building without the expressed written permission of the Department.
+f) No person shall use the kitchen appliances (refrigerators, stoves) at any park facility without expressed written permission of the Department.
+g) Persons shall clean-up after use of the park building, including decorations and food.
+h) No person shall use a sound amplifying system inside a park building without written authorization from the Department.
+
+
+Participants are prohibited from performing stunts, tricks, or luge skateboarding on all other public property
