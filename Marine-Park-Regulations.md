@@ -16,10 +16,9 @@ There are a ton of park venue rules.  Below is a summary of the most important o
 
 ### Behavior 
 - NO SMOKING
-- NO VENDING
 
 ### Parking 
-There are less than 50 parking spots, so we encourage people to carpool or take public transportation
+There are less than 50 parking spots, so we encourage people to carpool (see our Slack channel for the event) or take public transportation
 
 [Marine Park Directions, Parking info and Pictures](https://github.com/civictechstructure/party/wiki/Marine-Park-Auditorium-Directions,-Parking-Info-and-Pictures)
 
