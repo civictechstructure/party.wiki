@@ -171,7 +171,7 @@ No person shall:
    1. use park buildings while barefoot or shirtless.
    1. remove park facility supplies, including but not limited to paper towels, toilet paper or office supplies.
    1. place belongings on furniture so as to prevent others from having access to seating areas.
-3.  Park Meeting Rooms and Auditorium (XI)
+3. Park Meeting Rooms and Auditorium (XI)
    1. At least one supervising adult must be on-site for every group of ten children under the age of twelve.
    1. No person shall attach decorations using tape, nails, screws, staples, or other methods to walls, windows or other facility structures that might cause damage to the facility.
    1. No person shall light a candle, incense, oil burner, or another lighted device, except for temporary use on a cake.
