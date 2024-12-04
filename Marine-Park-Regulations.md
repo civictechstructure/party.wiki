@@ -155,7 +155,6 @@ Persons or groups authorized to produce or host an event in a park or at the bea
    16. Park equipment and installations, including but not limited to light poles, drinking fountains, public art, bleachers, pergolas, picnic tables, benches, railings, fencing, signs, bike racks, and barbeque grills, shall not be used for exercise activity, except for equipment specifically designated by signage for exercising.
    17. No person shall bathe, enter, wade in, be present in, or remain in any fountain in any City park. No person shall allow any animal in his or her custody or control to bathe, enter, wade in, be present in, or remain in any fountain in any City park. This rule shall not apply to the runnels in Tongva Park or to playground splash pads.
    18. No person shall operate or ride a pedicab within any park.
-
 2. Park Building (X)
 When using a park building, a person shall be considerate of others by refraining from activities that may disturb other users, disrupt activities or damage the facilities. Persons who do not follow the rules will be asked to leave the building.
 No person shall:
