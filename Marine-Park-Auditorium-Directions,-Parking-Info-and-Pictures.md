@@ -17,16 +17,7 @@ There is designated handicap parking in front of the auditorium.
 
 - [Google Maps directions](https://www.google.com/maps/place/1406+Marine+St,+Santa+Monica,+CA+90405/@34.0062222,-118.4676402,935m/data=!3m2!1e3!4b1!4m6!3m5!1s0x80c2baddc70a93c3:0x8e73843883137375!8m2!3d34.0062178!4d-118.4650653!16s%2Fg%2F11b8v5dh7g?entry=ttu&g_ep=EgoyMDI0MTEyNC4xIKXMDSoASAFQAw%3D%3D)
 
-### Cost
-- Parking
-  - The parking at the park is FREE
-  - If the parking lot fills up, remember to observe any neighborhood parking restrictions (neighborhood parking is by resident permit only)
-- Contributions
-  - Food and Non-Alcoholic Drinks
-    - please check out what other [people are bringing](https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview) and then fill out the [contribution form](https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform) with the items you plan to bring
-  - Donations instead of food/drink contributions
-     - If you can't bring anything (time or ability constraints) we have an option for that on the contribution form
-  - Your presence is more important than what you bring
-    - If you can't bring anything (monetarily), please still fill out the contribution form. There is an option for not bringing anything, and this will let us know who has and has not filled out the form, so we can bug the people who have not.  We will of course keep this information completely confidential, and it will not be published or shared.  It will help us make sure that we buy enough extra food.
-  - Games and Activities
-    - Don't forget to bring any games or activities that don't violate the [Marine Park Regulations]()
+### Parking
+- The parking at the park is FREE
+- There are less than 50 parking spots, so we encourage people to carpool (see our Slack channel for the event) or take public transportation
+- If the parking lot fills up, remember to observe any neighborhood parking restrictions (neighborhood parking is by resident permit only)
