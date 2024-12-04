@@ -2,7 +2,7 @@ There are a ton of park venue rules.  Below is a summary of the most important o
 
 ### Food and Beverage
 - NO ALCOHOLIC BEVERAGES IN ANY FORM
-- NO Non-recyclable plastic food and polystyrene (“Styrofoam”) containers. This includes no.6 in the recycling logo. For more information, visit https://www.santamonica.gov/press/2018/08/15/santa-monica-city-council-approves-expanded-ban-on-single-use-plastics
+- NO NON-RECYCLABLE PLASTIC FOOD AND POLYSTYRENE (“STYROFOAM”) CONTAINERS. This includes no.6 in the recycling logo. For more information, visit https://www.santamonica.gov/press/2018/08/15/santa-monica-city-council-approves-expanded-ban-on-single-use-plastics
 - Not a park rule but a Hack for LA one: Leftover food at the end of the night: We will provide some to go containers for people to take the extras, but if some of the food you brought remains, you will have to take it off the premises when you go.
 
 ### Noise
