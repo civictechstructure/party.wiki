@@ -156,16 +156,30 @@ Persons or groups authorized to produce or host an event in a park or at the bea
    17. No person shall bathe, enter, wade in, be present in, or remain in any fountain in any City park. No person shall allow any animal in his or her custody or control to bathe, enter, wade in, be present in, or remain in any fountain in any City park. This rule shall not apply to the runnels in Tongva Park or to playground splash pads.
    18. No person shall operate or ride a pedicab within any park.
 
-XI. Park Meeting Rooms and Auditorium
-
-a) At least one supervising adult must be on-site for every group of ten children under the age of twelve.
-b) No person shall attach decorations using tape, nails, screws, staples, or other methods to walls, windows or other facility structures that might cause damage to the facility.
-c) No person shall light a candle, incense, oil burner, or another lighted device, except for temporary use on a cake.
-d) No person shall remove chairs, tables, or other equipment from the park facility.
-e) No person shall store equipment and/or supplies in a park building without the expressed written permission of the Department.
-f) No person shall use the kitchen appliances (refrigerators, stoves) at any park facility without expressed written permission of the Department.
-g) Persons shall clean-up after use of the park building, including decorations and food.
-h) No person shall use a sound amplifying system inside a park building without written authorization from the Department.
-
+2. Park Building (X)
+When using a park building, a person shall be considerate of others by refraining from activities that may disturb other users, disrupt activities or damage the facilities. Persons who do not follow the rules will be asked to leave the building.
+No person shall:
+   1. sleep in a park building.
+   1. solicit in a park building.
+   1. deface or soil park buildings, materials, or equipment.
+   1. use a park building while intoxicated.
+   1. disrupt the park building with noisy or disorderly conduct or with bodily hygiene so offensive as to constitute a nuisance to other persons.
+   1. leave belongings unattended.
+   1. leave a child under the age of twelve unattended in park buildings.
+   1. use personal equipment that is disruptive, noisy, or unsafe.
+   1. bring pets or animals into park buildings (except services animals).
+   1. bring large objects exceeding 24”x18”x16” into the park building such as bicycles or shopping carts (conveyances necessary to transport persons are permitted).
+   1. use park buildings while barefoot or shirtless.
+   1. remove park facility supplies, including but not limited to paper towels, toilet paper or office supplies.
+   1. place belongings on furniture so as to prevent others from having access to seating areas.
+3.  Park Meeting Rooms and Auditorium (XI)
+   1. At least one supervising adult must be on-site for every group of ten children under the age of twelve.
+   1. No person shall attach decorations using tape, nails, screws, staples, or other methods to walls, windows or other facility structures that might cause damage to the facility.
+   1. No person shall light a candle, incense, oil burner, or another lighted device, except for temporary use on a cake.
+   1. No person shall remove chairs, tables, or other equipment from the park facility.
+   1. No person shall store equipment and/or supplies in a park building without the expressed written permission of the Department.
+   1. No person shall use the kitchen appliances (refrigerators, stoves) at any park facility without expressed written permission of the Department.
+   1. Persons shall clean-up after use of the park building, including decorations and food.
+   1. No person shall use a sound amplifying system inside a park building without written authorization from the Department.
 
 Participants are prohibited from performing stunts, tricks, or luge skateboarding on all other public property
