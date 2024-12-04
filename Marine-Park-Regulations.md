@@ -100,7 +100,7 @@ Kitchen space can be used for counter space and the sink only.
 5. Any user group serving food to the general public must comply with all applicable State and Local Health
 Codes and obtain licenses and permits required by law.
 6. The use of non-recyclable plastic food and polystyrene (“Styrofoam”) containers are prohibited. This includes
-no.6 in the recycling logo. For more information visit www.smepd.org/container.
+no.6 in the recycling logo. For more information visit ~www.smepd.org/container~. Use this URL instead: https://www.santamonica.gov/press/2018/08/15/santa-monica-city-council-approves-expanded-ban-on-single-use-plastics
 
 E. MISCELLANEOUS
 
