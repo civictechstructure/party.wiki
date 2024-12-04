@@ -23,11 +23,10 @@ There are less than 50 parking spots, so we encourage people to carpool or take 
 
 [Marine Park Directions, Parking info and Pictures](https://github.com/civictechstructure/party/wiki/Marine-Park-Auditorium-Directions,-Parking-Info-and-Pictures)
 
-This information was sourced from [Santa Monica Gov Park Rules](https://www.santamonica.gov/park-rules)
-
-This information is provided by CTS for the Hack for LA 2024 Winter Social
+This information is provided by CTS for the Hack for LA 2024 Winter Social, see below for sources
 
 ---
+Excerpt from [PDF Application](https://anprod.active.com/santamonicarecreation/servlet/downloadFile.sdi?uploadedfile_id=Vk54VG1qMDRxaFVoY21KMVRKSFJhdz09)
 
 ### Full Rules of Santa Monica Parks Department and Marine Park
 
