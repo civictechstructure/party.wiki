@@ -144,17 +144,17 @@ Persons or groups authorized to produce or host an event in a park or at the bea
    11. No person shall post signs or handbills on fences, buildings, or park amenities unless authorized by the Department.
    12. No person shall store athletic, sports, or other equipment within any park unless otherwise lawfully authorized to do so.
    13. Park users shall not produce loud and unreasonable noise, including, playing music, using amplification equipment, or playing a musical instrument, which disturbs, injures, or endangers the health or peace of others between the following hours:
-      14. 10 p.m. Sunday – 8 a.m. Monday 
-      15. 10 p.m. Monday – 8 a.m. Tuesday 
-      16. 10 p.m. Tuesday – 8 a.m. Wednesday 
-      17. 10 p.m. Wednesday – 8 a.m. Thursday 
-      18. 10 p.m. Thursday – 8 a.m. Friday 
-      19. 10 p.m. Friday – 8 a.m. Saturday 10 p.m. Saturday – 9 a.m. Sunday 
-   20. All permit holders must display a copy of their permit when asked by authorized City personnel.
-   21. Except as may be provided in an approved Community Events Permit, no person shall use or operate sound amplifying equipment within Ocean View Park. 
-   22. Park equipment and installations, including but not limited to light poles, drinking fountains, public art, bleachers, pergolas, picnic tables, benches, railings, fencing, signs, bike racks, and barbeque grills, shall not be used for exercise activity, except for equipment specifically designated by signage for exercising.
-   23. No person shall bathe, enter, wade in, be present in, or remain in any fountain in any City park. No person shall allow any animal in his or her custody or control to bathe, enter, wade in, be present in, or remain in any fountain in any City park. This rule shall not apply to the runnels in Tongva Park or to playground splash pads.
-   24. No person shall operate or ride a pedicab within any park.
+      - 10 p.m. Sunday – 8 a.m. Monday 
+      - 10 p.m. Monday – 8 a.m. Tuesday 
+      - 10 p.m. Tuesday – 8 a.m. Wednesday 
+      - 10 p.m. Wednesday – 8 a.m. Thursday 
+      - 10 p.m. Thursday – 8 a.m. Friday 
+      - 10 p.m. Friday – 8 a.m. Saturday 10 p.m. Saturday – 9 a.m. Sunday 
+   14. All permit holders must display a copy of their permit when asked by authorized City personnel.
+   15. Except as may be provided in an approved Community Events Permit, no person shall use or operate sound amplifying equipment within Ocean View Park. 
+   16. Park equipment and installations, including but not limited to light poles, drinking fountains, public art, bleachers, pergolas, picnic tables, benches, railings, fencing, signs, bike racks, and barbeque grills, shall not be used for exercise activity, except for equipment specifically designated by signage for exercising.
+   17. No person shall bathe, enter, wade in, be present in, or remain in any fountain in any City park. No person shall allow any animal in his or her custody or control to bathe, enter, wade in, be present in, or remain in any fountain in any City park. This rule shall not apply to the runnels in Tongva Park or to playground splash pads.
+   18. No person shall operate or ride a pedicab within any park.
 
 XI. Park Meeting Rooms and Auditorium
 
