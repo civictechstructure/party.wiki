@@ -16,6 +16,7 @@ There are a ton of park venue rules.  Below is a summary of the most important o
 
 ### Behavior 
 - NO SMOKING
+- NO disorderly conduct or bodily hygiene so offensive as to constitute a nuisance to other persons.
 
 ### Parking 
 There are less than 50 parking spots, so we encourage people to carpool (see our Slack channel for the event) or take public transportation
