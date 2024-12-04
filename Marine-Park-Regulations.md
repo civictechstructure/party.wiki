@@ -1,22 +1,22 @@
-Marine Park PROHIBITS a variety of things.  We have broken them down into categories to make it easier to read.
+There are a ton of park venue rules.  Below is a summary of the most important ones followed by their original sources.
 
 ### Food and Beverage
-- ALCOHOLIC BEVERAGES IN ANY FORM
-- Non-recyclable plastic food and polystyrene (“Styrofoam”) containers. This includes no.6 in the recycling logo. For more information, visit https://www.santamonica.gov/press/2018/08/15/santa-monica-city-council-approves-expanded-ban-on-single-use-plastics
+- NO ALCOHOLIC BEVERAGES IN ANY FORM
+- NO Non-recyclable plastic food and polystyrene (“Styrofoam”) containers. This includes no.6 in the recycling logo. For more information, visit https://www.santamonica.gov/press/2018/08/15/santa-monica-city-council-approves-expanded-ban-on-single-use-plastics
 - Not a park rule but a Hack for LA one: Leftover food at the end of the night: We will provide some to go containers for people to take the extras, but if some of the food you brought remains, you will have to take it off the premises when you go.
 
 ### Noise
 - NO AMPLIFIED SOUND 
 
 ### Animals
-- ALL, EXCEPT SERVICE ANIMALS
+- NO ANIMALS, EXCEPT SERVICE ANIMALS.  No Emotional Support animals
 
 ### Infrastructure
-- MOON BOUNCES
+- NO MOON BOUNCES
 
 ### Behavior 
-- SMOKING
-- VENDING
+- NO SMOKING
+- NO VENDING
 
 ### Parking 
 There are less than 50 parking spots, so we encourage people to carpool or take public transportation
