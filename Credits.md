@@ -9,7 +9,7 @@ We create assets for our events.  These are the credits for the images we use
     <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSc7ERpCxSl34aQyI6E25Yrm_j_-ucUu09FtIpUWu2M18ZY4gw/viewform">Form-Games</a> and <a href="https://docs.google.com/spreadsheets/d/1sk8NoPZUc_SFuSRAlG6NE0ohRQOuUHKq6hEABE3rMv0/preview">Responses-Games</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
   </tr>
  <tr>
-    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
   </tr>
  <tr>
     <td>Artist: Unknown</td>
@@ -28,7 +28,7 @@ We create assets for our events.  These are the credits for the images we use
     <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a> and <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
   </tr>
  <tr>
-    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
   </tr>
  <tr>
     <td>Artist: Unknown</td>
@@ -47,10 +47,10 @@ We create assets for our events.  These are the credits for the images we use
     <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a> and <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
   </tr>
  <tr>
-    <td>Provider: </td>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
   </tr>
  <tr>
-    <td>Artist: </td>
+    <td>Artist: Unknown</td>
   </tr>
  <tr>
     <td>Modified by: Rabia and Bonnie</td>
@@ -104,7 +104,7 @@ We create assets for our events.  These are the credits for the images we use
     <td>Used In: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd24VQVqAMKhbQpRAppbGDg9yTItFE74M7TgPtD38G3vifxXg/viewform">Hack for LA 2024 Winter Social Google Form-White Elephant Holiday Bazaar</a></td>
   </tr>
  <tr>
-    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
   </tr>
  <tr>
     <td>Artist: Unknown </td>
@@ -123,7 +123,7 @@ We create assets for our events.  These are the credits for the images we use
     <td>Used In: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9oCM-1TP28x36E1Qm7kZQ-9ePfKJGI6_3FmcPVLZGpkNXNA/viewform">Hack for LA 2024 Winter Social - Party Committee</a></td>
   </tr>
  <tr>
-    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
   </tr>
  <tr>
     <td>Artist: Unknown </td>
@@ -141,7 +141,7 @@ We create assets for our events.  These are the credits for the images we use
     <td>Used In: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9oCM-1TP28x36E1Qm7kZQ-9ePfKJGI6_3FmcPVLZGpkNXNA/viewform">Hack for LA 2024 Winter Social - Party Committee</a></td>
   </tr>
  <tr>
-    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
   </tr>
  <tr>
     <td>Artist: Unknown </td>
@@ -160,7 +160,7 @@ We create assets for our events.  These are the credits for the images we use
     <td>Used In: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9oCM-1TP28x36E1Qm7kZQ-9ePfKJGI6_3FmcPVLZGpkNXNA/viewform">Hack for LA 2024 Winter Social - Party Committee</a></td>
   </tr>
  <tr>
-    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
   </tr>
  <tr>
     <td>Artist: Unknown </td>
@@ -180,7 +180,7 @@ We create assets for our events.  These are the credits for the images we use
     <td>Used In: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9oCM-1TP28x36E1Qm7kZQ-9ePfKJGI6_3FmcPVLZGpkNXNA/viewform">Hack for LA 2024 Winter Social - Party Committee</a></td>
   </tr>
  <tr>
-    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
   </tr>
  <tr>
     <td>Artist: Unknown </td>
