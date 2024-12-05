@@ -1,12 +1,12 @@
-We create assets for our events.  This is where you will find the details of what we create
+We create assets for our events.  These are the credits for the images we use
 
 <table border="1">
-  <tr>
+ <tr>
     <td rowspan="6"><img src="https://github.com/user-attachments/assets/a01398ff-d8ff-4e38-bbe4-4e020398d296" width=100px alt="games"></td>
     <td>Name: <a href="https://www.freepik.com/free-vector/hand-drawn-board-games-element_144643664.htm">Board Games</a></td>
   </tr>
   <tr>
-    <td>Used In: Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSc7ERpCxSl34aQyI6E25Yrm_j_-ucUu09FtIpUWu2M18ZY4gw/viewform">Form-Games</a> and <a href="https://docs.google.com/spreadsheets/d/1sk8NoPZUc_SFuSRAlG6NE0ohRQOuUHKq6hEABE3rMv0/preview">Responses-Games</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
+    <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSc7ERpCxSl34aQyI6E25Yrm_j_-ucUu09FtIpUWu2M18ZY4gw/viewform">Form-Games</a> and <a href="https://docs.google.com/spreadsheets/d/1sk8NoPZUc_SFuSRAlG6NE0ohRQOuUHKq6hEABE3rMv0/preview">Responses-Games</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
   </tr>
  <tr>
     <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
@@ -25,7 +25,7 @@ We create assets for our events.  This is where you will find the details of wha
     <td>Name: <a href="https://www.freepik.com/free-vector/hand-drawn-cheeseboard-illustration-with-accompaniments_12151480.htm">Cheese Board</a></td>
   </tr>
   <tr>
-    <td>Used In: Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a> and <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
+    <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a> and <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
   </tr>
  <tr>
     <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
@@ -44,7 +44,7 @@ We create assets for our events.  This is where you will find the details of wha
     <td>Name: <a href="https://www.freepik.com/free-vector/cookies-coffee-plate_25667866.htm#fromView=search&page=1&position=1&uuid=8221cf41-5b1b-453b-a28d-1b75d65973cb">Cookie Platter</a></td>
   </tr>
   <tr>
-    <td>Used In: Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a> and <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
+    <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a> and <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
   </tr>
  <tr>
     <td>Provider: </td>
@@ -59,11 +59,11 @@ We create assets for our events.  This is where you will find the details of wha
     <td>Figma: <a href="https://www.figma.com/design/WmSRlqpNdRY0nB7Jpwlh4Q/Untitled?node-id=2101-2&node-type=canvas&t=QKsoozHHmZWeQBx2-0">CTS</a></td>
   </tr>
   <tr>
-    <td rowspan="6"><img src="https://github.com/user-attachments/assets/cb7d64a2-1bdf-44be-9661-4470257adca0" width=100px alt="Winter Social 2024 Meetup Banner"></td>
+    <td rowspan="6"><img src="https://github.com/user-attachments/assets/3678575b-29fb-4602-9443-0ca2ebe45579" width=100px alt="Hack for LA 2024 Winter Social 2024 Meetup Banner"></td>
     <td>Name: <a href="https://www.canva.com/templates/EAEvcFE5M3w-welcome-winter-penguin-bear-desktop-wallpaper">Welcome Winter Penguin Bear Desktop Wallpaper</a></td>
   </tr>
   <tr>
-    <td>Used In: <a href="https://www.meetup.com/hackforla/events/297884803">Winter Social 2024 Meetup Banner<a></td>
+    <td>Used In: <a href="https://www.meetup.com/hackforla/events/297884803">Hack for LA 2024 Winter Social 2024 Meetup Banner<a></td>
   </tr>
  <tr>
     <td>Provider: <a href="https://www.canva.com/">Canva</a></td>
@@ -78,11 +78,11 @@ We create assets for our events.  This is where you will find the details of wha
     <td>Figma: <a href="https://www.figma.com/design/WmSRlqpNdRY0nB7Jpwlh4Q/Untitled?node-id=2101-2&node-type=canvas&t=QKsoozHHmZWeQBx2-0">CTS</a></td>
   </tr>
   <tr>
-    <td rowspan="6"><img src="https://github.com/user-attachments/assets/4791e413-9159-4fea-b047-30dd07c75a46" width=100px alt="Winter scene with friendly bear and penguin holding food platters"></td>
+    <td rowspan="6"><img src="https://github.com/user-attachments/assets/a35db894-18cc-4394-b644-e1d91c951508" width=100px alt="Winter scene with friendly bear and penguin holding food platters"></td>
     <td>Name: <a href="https://www.canva.com/templates/EAFzYJgs_JE-blue-and-white-bear-illustrative-hello-winter-canvas-banner/">Blue and White Bear Illustrative Hello Winter Canvas Banner</a></td>
   </tr>
   <tr>
-    <td>Used In: Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a>, <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a></td>
+    <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a>, <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a>, <a href="https://docs.google.com/forms/d/e/1FAIpQLSc7ERpCxSl34aQyI6E25Yrm_j_-ucUu09FtIpUWu2M18ZY4gw/viewform">Form-Games</a> and <a href="https://docs.google.com/spreadsheets/d/1sk8NoPZUc_SFuSRAlG6NE0ohRQOuUHKq6hEABE3rMv0/preview">Responses-Games</a></td>
   </tr>
  <tr>
     <td>Provider: <a href="https://www.canva.com/">Canva</a></td>
@@ -97,17 +97,93 @@ We create assets for our events.  This is where you will find the details of wha
     <td>Figma: <a href="https://www.figma.com/design/WmSRlqpNdRY0nB7Jpwlh4Q/Untitled?node-id=2101-2&node-type=canvas&t=QKsoozHHmZWeQBx2-0">CTS</a></td>
   </tr>
   <tr>
-    <td rowspan="6"><img src="https://github.com/user-attachments/assets/409bf9e6-4f91-4550-9913-f56b36d9cd28" width=100px alt="winter scene with friendly bear and penguin holding games"></td>
-    <td>Name: <a href="https://www.canva.com/templates/EAFzYJgs_JE-blue-and-white-bear-illustrative-hello-winter-canvas-banner/">Blue and White Bear Illustrative Hello Winter Canvas Banner</a></td>
+    <td rowspan="6"><img src="https://github.com/user-attachments/assets/68bd6378-7cd6-4557-820f-2eabf827ef6c" width=100px alt="christmas presents"></td>
+    <td>Name: <a href="https://www.freepik.com/free-vector/collection-flat-christmas-presents_3298876.htm">Flat Christmas Presents</a></td>
   </tr>
   <tr>
-    <td>Used In: Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSc7ERpCxSl34aQyI6E25Yrm_j_-ucUu09FtIpUWu2M18ZY4gw/viewform">Form-Games</a> and <a href="https://docs.google.com/spreadsheets/d/1sk8NoPZUc_SFuSRAlG6NE0ohRQOuUHKq6hEABE3rMv0/preview">Responses-Games</a></td>
+    <td>Used In: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd24VQVqAMKhbQpRAppbGDg9yTItFE74M7TgPtD38G3vifxXg/viewform">Hack for LA 2024 Winter Social Google Form-White Elephant Holiday Bazaar</a></td>
   </tr>
  <tr>
-    <td>Provider: <a href="https://www.canva.com/">Canva</a></td>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
   </tr>
  <tr>
-    <td>Artist: <a href="https://www.canva.com/p/vani-jains-team894580543">Vani Jain's Team</a></td>
+    <td>Artist: Unknown </td>
+  </tr>
+ <tr>
+    <td>Modified by: Rabia and Bonnie</td>
+  </tr>
+ <tr>
+    <td>Figma: <a href="https://www.figma.com/design/WmSRlqpNdRY0nB7Jpwlh4Q/Untitled?node-id=2101-2&node-type=canvas&t=QKsoozHHmZWeQBx2-0">CTS</a></td>
+  </tr>
+   <tr>
+    <td rowspan="6"><img src="https://github.com/user-attachments/assets/d5fadcd3-ba04-4dd9-a4c9-e16eedac4fc0" width=100px alt"table and 4 chairs></td>
+    <td>Name: <a href="https://www.freepik.com/free-vector/desk-with-four-chairs-isolated-white_11770507.htm">Desk with 4 chairs</a></td>
+  </tr>
+  <tr>
+    <td>Used In: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9oCM-1TP28x36E1Qm7kZQ-9ePfKJGI6_3FmcPVLZGpkNXNA/viewform">Hack for LA 2024 Winter Social - Party Committee</a></td>
+  </tr>
+ <tr>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+  </tr>
+ <tr>
+    <td>Artist: Unknown </td>
+  </tr>
+ <tr>
+    <td>Modified by: Rabia and Bonnie</td>
+  </tr>
+ <tr>
+    <td>Figma: <a href="https://www.figma.com/design/WmSRlqpNdRY0nB7Jpwlh4Q/Untitled?node-id=2101-2&node-type=canvas&t=QKsoozHHmZWeQBx2-0">CTS</a></td>
+  </tr>
+      <td rowspan="6"><img src="https://github.com/user-attachments/assets/4bb1171e-0a75-4cc0-a45a-23a970657041" width=100px alt="checklist books and moving boxes"></td>
+    <td>Name: <a href="https://www.freepik.com/free-vector/house-moving-concept_10183177.htm">Checklist books and moving boxes</a></td>
+  </tr>
+  <tr>
+    <td>Used In: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9oCM-1TP28x36E1Qm7kZQ-9ePfKJGI6_3FmcPVLZGpkNXNA/viewform">Hack for LA 2024 Winter Social - Party Committee</a></td>
+  </tr>
+ <tr>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+  </tr>
+ <tr>
+    <td>Artist: Unknown </td>
+  </tr>
+ <tr>
+    <td>Modified by: Rabia and Bonnie</td>
+  </tr>
+ <tr>
+    <td>Figma: <a href="https://www.figma.com/design/WmSRlqpNdRY0nB7Jpwlh4Q/Untitled?node-id=2101-2&node-type=canvas&t=QKsoozHHmZWeQBx2-0">CTS</a></td>
+  </tr>
+  <tr>
+    <td rowspan="6"><img src="https://github.com/user-attachments/assets/40ea23ab-ed37-4fd2-91e6-52e55d2271e7" width=100px></td>
+    <td>Name: <a href="https://www.freepik.com/free-vector/garbage-color-icons_4426188.htm">Garbage Color Icons</a></td>
+  </tr>
+  <tr>
+    <td>Used In: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9oCM-1TP28x36E1Qm7kZQ-9ePfKJGI6_3FmcPVLZGpkNXNA/viewform">Hack for LA 2024 Winter Social - Party Committee</a></td>
+  </tr>
+ <tr>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+  </tr>
+ <tr>
+    <td>Artist: Unknown </td>
+  </tr>
+ <tr>
+    <td>Modified by: Rabia and Bonnie</td>
+  </tr>
+ <tr>
+    <td>Figma: <a href="https://www.figma.com/design/WmSRlqpNdRY0nB7Jpwlh4Q/Untitled?node-id=2101-2&node-type=canvas&t=QKsoozHHmZWeQBx2-0">CTS</a></td>
+  </tr>
+  <tr>
+    <td rowspan="6"><img src="https://github.com/user-attachments/assets/483748f2-284c-4170-96b0-c504e0a73765" 
+ width=100px alt="stopwatch"></td>
+    <td>Name: <a href="https://www.freepik.com/free-vector/stopwatch-timer-red-colour_373047834.htm">Stopwatch Timer Red Color</a></td>
+  </tr>
+  <tr>
+    <td>Used In: <a href="https://docs.google.com/forms/d/e/1FAIpQLSd9oCM-1TP28x36E1Qm7kZQ-9ePfKJGI6_3FmcPVLZGpkNXNA/viewform">Hack for LA 2024 Winter Social - Party Committee</a></td>
+  </tr>
+ <tr>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</></td>
+  </tr>
+ <tr>
+    <td>Artist: Unknown </td>
   </tr>
  <tr>
     <td>Modified by: Rabia and Bonnie</td>
@@ -116,4 +192,3 @@ We create assets for our events.  This is where you will find the details of wha
     <td>Figma: <a href="https://www.figma.com/design/WmSRlqpNdRY0nB7Jpwlh4Q/Untitled?node-id=2101-2&node-type=canvas&t=QKsoozHHmZWeQBx2-0">CTS</a></td>
   </tr>
 </table>
-
