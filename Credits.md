@@ -25,7 +25,7 @@ We create assets for our events.  These are the credits for the images we use
     <td>Name: <a href="https://www.freepik.com/free-vector/hand-drawn-cheeseboard-illustration-with-accompaniments_12151480.htm">Cheese Board</a></td>
   </tr>
   <tr>
-    <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a> and <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
+    <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food & Sundries</a> and <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food & Sundries</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
   </tr>
  <tr>
     <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
@@ -44,7 +44,7 @@ We create assets for our events.  These are the credits for the images we use
     <td>Name: <a href="https://www.freepik.com/free-vector/cookies-coffee-plate_25667866.htm#fromView=search&page=1&position=1&uuid=8221cf41-5b1b-453b-a28d-1b75d65973cb">Cookie Platter</a></td>
   </tr>
   <tr>
-    <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a> and <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
+    <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food & Sundries</a> and <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food & Sundries</a> / <a href="https://www.meetup.com/hackforla/events/297884803">Meetup header<a></td>
   </tr>
  <tr>
     <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
@@ -82,7 +82,7 @@ We create assets for our events.  These are the credits for the images we use
     <td>Name: <a href="https://www.canva.com/templates/EAFzYJgs_JE-blue-and-white-bear-illustrative-hello-winter-canvas-banner/">Blue and White Bear Illustrative Hello Winter Canvas Banner</a></td>
   </tr>
   <tr>
-    <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food</a>, <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food</a>, <a href="https://docs.google.com/forms/d/e/1FAIpQLSc7ERpCxSl34aQyI6E25Yrm_j_-ucUu09FtIpUWu2M18ZY4gw/viewform">Form-Games</a> and <a href="https://docs.google.com/spreadsheets/d/1sk8NoPZUc_SFuSRAlG6NE0ohRQOuUHKq6hEABE3rMv0/preview">Responses-Games</a></td>
+    <td>Used In: Hack for LA 2024 Winter Social Google <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGouGND6wvUdtx3iYTjWgDXYYdTE3Zbyzpf9K-_GoUaVRPlA/viewform">Form-Food & Sundries</a>, <a href="https://docs.google.com/spreadsheets/d/1t0hAACJs4sjCpYEammwrsV1Nfa_0ghZoSZWoTagl_sE/preview">Responses-Food & Sundries</a>, <a href="https://docs.google.com/forms/d/e/1FAIpQLSc7ERpCxSl34aQyI6E25Yrm_j_-ucUu09FtIpUWu2M18ZY4gw/viewform">Form-Games</a> and <a href="https://docs.google.com/spreadsheets/d/1sk8NoPZUc_SFuSRAlG6NE0ohRQOuUHKq6hEABE3rMv0/preview">Responses-Games</a></td>
   </tr>
  <tr>
     <td>Provider: <a href="https://www.canva.com/">Canva</a></td>
