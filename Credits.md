@@ -210,4 +210,23 @@ We create assets for our events.  These are the credits for the images we use
  <tr>
     <td>Figma: <a href="https://www.figma.com/design/WmSRlqpNdRY0nB7Jpwlh4Q/Untitled?node-id=2101-2&node-type=canvas&t=QKsoozHHmZWeQBx2-0">CTS</a></td>
   </tr>
+ <tr>
+    <td rowspan="6"><img src="https://github.com/user-attachments/assets/0f3dde35-987f-4551-80c4-200be9b6ca3b" width=100px alt="falling popcorn"></td>
+    <td>Name: <a href="https://www.freepik.com/free-vector/realistic-falling-sweet-salted-popcorn-white-background-vector-illustration_37421281.htm">Realistic Falling Sweet Salted Popcorn White Background Vector Illustration</a></td>
+  </tr>
+  <tr>
+    <td>Used In: Hack for LA  Google <a href="https://docs.google.com/forms/d/1vq594W0O9Jp9wu_KSdLhK8iugdun6JPRhQmZDkq7o1M/preview">Form-Party Committee Interest</a> and <a href="https://docs.google.com/spreadsheets/d/1csbvDzBtw046GSqccPuWLXiOMMfGB_fH5V3-wWjbwYw/preview">Responses-Party Committee Interest</a> </td>
+  </tr>
+ <tr>
+    <td>Provider: <a href="https://www.freepik.com">Freepik</a></td>
+  </tr>
+ <tr>
+    <td>Artist: Unknown</td>
+  </tr>
+ <tr>
+    <td>Modified by: Rabia</td>
+  </tr>
+ <tr>
+    <td>Figma: <a href="https://www.figma.com/design/WmSRlqpNdRY0nB7Jpwlh4Q/Untitled?node-id=2101-2&node-type=canvas&t=QKsoozHHmZWeQBx2-0">CTS</a></td>
+  </tr>
 </table>
