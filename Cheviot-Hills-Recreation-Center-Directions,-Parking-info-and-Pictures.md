@@ -8,7 +8,7 @@ The party is located in Picnic Area 2 of The Cheviot Hills Recreation Area
 <br>Address: 2551 Motor Ave., Los Angeles, CA 90064 (Picnic Area 2)
 
 ### Accessibility
-There is handicap parking designated in front of the Picnic Area 2).  The picnic area surface is relatively flat, and the dirt area under the picnic tables should be hard packed this time of year (no recent rains) to allow for wheelchair access.
+There is handicap parking designated in front of the Picnic Area 2.  The picnic area surface is relatively flat, and the dirt area under the picnic tables should be hard packed this time of year (no recent rains) to allow for wheelchair access.
 
 ### Directions
 - Google Map directions to [parking area next to picnic](https://www.google.com/maps/dir//Parking+lot,+2459+Motor+Ave,+Los+Angeles,+CA+90064/@34.0454435,-118.4125289,18z/data=!4m9!4m8!1m0!1m5!1m1!1s0x80c2bbc1ddaf5edf:0xf585812f0d29eb59!2m2!1d-118.4122027!2d34.0457214!3e0?entry=ttu) - When this lot fills up, use the main parking lot at the entrance to the park.
