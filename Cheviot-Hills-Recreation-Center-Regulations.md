@@ -37,4 +37,4 @@ these rules and regulations.
 
 This information was sourced from [Cheviot Hills Recreation Center Facility Rental Information and Policies](https://www.laparks.org/sites/default/files/reccenter/cheviot-hills-recreation-center/pdf/2021-facility-rental-information-and-policies.pdf)
 
-This information is provided by CTS for the Hack for LA 2024 Summer Potluck Picnic
+This information is provided by CTS for the Hack for LA 2025 Summer Potluck Picnic
