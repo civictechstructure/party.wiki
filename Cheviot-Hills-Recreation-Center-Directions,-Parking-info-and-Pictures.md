@@ -28,4 +28,4 @@ There is handicap parking designated in front of the Picnic Area 2.  The picnic 
   - Your presence is more important than what you bring
     - If you can't bring anything (monetarily), please still fill out the contribution form. There is an option for not bringing anything, and this will let us know who has and has not filled out the form, so we can bug the people who have not.  We will of course keep this information completely confidential, and it will not be published or shared.  It will help us make sure that we buy enough extra food.
   - Games and Activities
-    - Don't forget to bring any games or activities that don't violate the [Cheviot Hills Recreation Center Regulations](https://github.com/civictechstructure/party/wiki/Cheviot-Hills-Recreation-Center-Regulations)
+    - Feel free to bring any games or activities that don't violate the [Cheviot Hills Recreation Center Regulations](https://github.com/civictechstructure/party/wiki/Cheviot-Hills-Recreation-Center-Regulations)
