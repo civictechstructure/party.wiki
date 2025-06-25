@@ -26,7 +26,8 @@ Cheviot Hills Recreation Center PROHIBITS a variety of things.  We have broken t
 - GAMBLING
 - LITTERING
 
-PARKING: There is absolutely NO parking in red/yellow zones, no double parking at any time,
+PARKING: Parking is available on a first come first serve basis. 
+There is absolutely NO parking in red/yellow zones, no double parking at any time,
 no parking in designated staff spaces, and no parking in the tennis court parking lot. Violators
 will be cited and/or towed. Staff will be present to monitor group size and conduct. It is the
 responsibility of the person initiating the reservation to inform all members of the group of
