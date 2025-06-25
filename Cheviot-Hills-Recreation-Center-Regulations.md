@@ -4,6 +4,7 @@ Cheviot Hills Recreation Center PROHIBITS a variety of things.  We have broken t
 - ALCOHOLIC BEVERAGES IN ANY FORM
 - PERSONAL BARBECUES
 - FOOD OR GAME TRUCKS
+- GAS POWERED COOKING EQUIPMENT
 
 ### Noise
 - PLAYING AMPLIFIED SOUND
@@ -16,6 +17,7 @@ Cheviot Hills Recreation Center PROHIBITS a variety of things.  We have broken t
 
 ### Infrastructure
 - CANOPIES
+- TENTS
 - POSTING OF SIGNS
 - DUNK TANKS
 - GENERATORS
