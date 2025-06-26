@@ -22,7 +22,7 @@ There is handicap parking designated in front of the Picnic Area 2.  The picnic 
   - If the parking lots fill up, remember to observe any neighborhood parking restrictions
 - Contributions
   - Food, Drink and BBQ
-    - please check out our Slack and Meetup invites to see what other members are bringing and to fill out the contribution form with what you plan to bring
+    - Please check out our Slack and Meetup invites to see what other members are bringing and to fill out the [contribution form](https://docs.google.com/forms/d/e/1FAIpQLScZ2Ce8s5UumrWZvM3RMv7nehHsfDC7EhNuJLGu4pYC6-Mcqg/viewform) with what you plan to bring
   - Donations instead of food/drink contributions
      - If you can't bring anything (time or ability constraints) we have an option for that on the contribution form
   - Your presence is more important than what you bring
