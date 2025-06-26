@@ -19,6 +19,7 @@ Cheviot Hills Recreation Center PROHIBITS a variety of things.  We have broken t
 - CANOPIES
 - TENTS
 - POSTING OF SIGNS
+- STAKING ANYTHING INTO THE GROUND
 - DUNK TANKS
 - GENERATORS
 - MOON BOUNCES
