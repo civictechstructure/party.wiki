@@ -40,6 +40,6 @@ these rules and regulations.
 ---
 [Cheviot Hills Recreation Center Directions, Parking info and Pictures](https://github.com/civictechstructure/party/wiki/Cheviot-Hills-Recreation-Center-Directions,-Parking-info-and-Pictures)
 
-This information was sourced from [Cheviot Hills Recreation Center Facility Rental Information and Policies](https://www.laparks.org/sites/default/files/reccenter/cheviot-hills-recreation-center/pdf/2021-facility-rental-information-and-policies.pdf)
+This information was sourced from [Cheviot Hills Recreation Center Facility Rental Information and Policies](https://www.laparks.org/sites/default/files/reccenter/cheviot-hills-recreation-center/media/picnic-areas-info-and-agreement_1.pdf)
 
 This information is provided by CTS for the Hack for LA 2025 Summer Potluck Picnic
